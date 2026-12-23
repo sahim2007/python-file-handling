@@ -58,4 +58,4 @@ Sahim
 
 ## Project UI
 
-![File Handling System](file handling-ui.png.png)
+![File Handling System](file-handling-ui.png)
